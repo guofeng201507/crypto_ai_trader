@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "alphavantage": {
+      "type": "jsonrpc",
+      "url": "https://mcp.alphavantage.co/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_ALPHA_VANTAGE_API_KEY",
+        "Content-Type": "application/json"
+      }
+    }
+  }
+}
